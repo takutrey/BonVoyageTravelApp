@@ -1,0 +1,1912 @@
+{
+  "place": {
+    "id": "550c1741-ef8e-4f4d-bb29-8e686733a516",
+    "name": "Hillside Dams",
+    "city": "Bulawayo",
+    "province": "Matebeleland South",
+    "country": "Zimbabwe",
+    "location": {
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      },
+      "type": "Point",
+      "coordinates": [
+        28.6136284,
+        -20.1946047
+      ]
+    },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs7snDYR4yx8IAho98McLnaYuBrRgZDON3Dg&s",
+    "placeId": "8179022347865444220",
+    "createdAt": "2025-09-11T13:01:42.634Z",
+    "updatedAt": "2025-09-16T08:12:07.142Z"
+  },
+  "scores": {
+    "overallScore": "9.0",
+    "hourlyScores": [
+      {
+        "hour": 6,
+        "score": 100,
+        "weather": null,
+        "crowd": 40,
+        "crowdDescription": "Low"
+      },
+      {
+        "hour": 7,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 8,
+        "score": 100,
+        "weather": {
+          "condition": "Clear",
+          "temp": 20.82,
+          "description": "clear sky"
+        },
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 9,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 10,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 11,
+        "score": 85,
+        "weather": {
+          "condition": "Clear",
+          "temp": 30.57,
+          "description": "clear sky"
+        },
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 12,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 13,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 14,
+        "score": 85,
+        "weather": {
+          "condition": "Clear",
+          "temp": 33.12,
+          "description": "clear sky"
+        },
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 15,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 16,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 17,
+        "score": 75,
+        "weather": {
+          "condition": "Clouds",
+          "temp": 32.53,
+          "description": "few clouds"
+        },
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 18,
+        "score": 100,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 19,
+        "score": 90,
+        "weather": null,
+        "crowd": 70,
+        "crowdDescription": "High"
+      },
+      {
+        "hour": 20,
+        "score": 70,
+        "weather": {
+          "condition": "Clouds",
+          "temp": 24.92,
+          "description": "scattered clouds"
+        },
+        "crowd": 70,
+        "crowdDescription": "High"
+      },
+      {
+        "hour": 21,
+        "score": 75,
+        "weather": null,
+        "crowd": 70,
+        "crowdDescription": "High"
+      }
+    ],
+    "recommendations": [
+      {
+        "time": 6,
+        "tip": "Golden hour — great for photography"
+      },
+      {
+        "time": 18,
+        "tip": "Golden hour — great for photography"
+      },
+      {
+        "time": 19,
+        "tip": "Golden hour — great for photography"
+      },
+      {
+        "tip": "Perfect day — highly recommended!"
+      },
+      {
+        "tip": "Quietest times today: 6:00"
+      },
+      {
+        "tip": "Avoid peak crowds at: 19, 20, 21:00"
+      },
+      {
+        "tip": "Stay hydrated - it's quite hot."
+      }
+    ],
+    "metadata": {
+      "totalHoursAnalyzed": 16,
+      "weatherDataPoints": 40,
+      "busyDataAvailable": true,
+      "busyDataSource": "BestTime API",
+      "venueInfo": {
+        "venue_id": "ven_30784f744f30577765324252345274574a7048566d31714a496843",
+        "venue_name": "Hillside Dams Conservancy Office",
+        "venue_address": "RJ47+5F2 Bulawayo Zimbabwe",
+        "venue_address_list": [
+          "RJ47+5F2",
+          "Bulawayo",
+          "Zimbabwe"
+        ],
+        "venue_timezone": "Africa/Harare",
+        "venue_dwell_time_min": 0,
+        "venue_dwell_time_max": 0,
+        "venue_dwell_time_avg": 0,
+        "venue_type": "HIKING",
+        "venue_types": [
+          "hiking_area",
+          "park",
+          "tourist_attraction"
+        ],
+        "venue_lat": -20.1946047,
+        "venue_lon": 28.6136284,
+        "rating": 4.2,
+        "reviews": 677,
+        "price_level": 0
+      }
+    }
+  },
+  "weatherData": {
+    "cod": "200",
+    "message": 0,
+    "cnt": 40,
+    "list": [
+      {
+        "dt": 1758110400,
+        "main": {
+          "temp": 33.12,
+          "feels_like": 30.71,
+          "temp_min": 33.12,
+          "temp_max": 34.45,
+          "pressure": 1011,
+          "sea_level": 1011,
+          "grnd_level": 867,
+          "humidity": 9,
+          "temp_kf": -1.33
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 1.73,
+          "deg": 33,
+          "gust": 3.73
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-17 12:00:00"
+      },
+      {
+        "dt": 1758121200,
+        "main": {
+          "temp": 32.53,
+          "feels_like": 30.22,
+          "temp_min": 32.53,
+          "temp_max": 32.56,
+          "pressure": 1009,
+          "sea_level": 1009,
+          "grnd_level": 866,
+          "humidity": 9,
+          "temp_kf": -0.03
+        },
+        "weather": [
+          {
+            "id": 801,
+            "main": "Clouds",
+            "description": "few clouds",
+            "icon": "02d"
+          }
+        ],
+        "clouds": {
+          "all": 11
+        },
+        "wind": {
+          "speed": 3.05,
+          "deg": 125,
+          "gust": 2.75
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-17 15:00:00"
+      },
+      {
+        "dt": 1758132000,
+        "main": {
+          "temp": 24.92,
+          "feels_like": 24.12,
+          "temp_min": 24.92,
+          "temp_max": 24.92,
+          "pressure": 1013,
+          "sea_level": 1013,
+          "grnd_level": 867,
+          "humidity": 25,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 802,
+            "main": "Clouds",
+            "description": "scattered clouds",
+            "icon": "03n"
+          }
+        ],
+        "clouds": {
+          "all": 25
+        },
+        "wind": {
+          "speed": 5.26,
+          "deg": 113,
+          "gust": 11.94
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-17 18:00:00"
+      },
+      {
+        "dt": 1758142800,
+        "main": {
+          "temp": 21.42,
+          "feels_like": 20.58,
+          "temp_min": 21.42,
+          "temp_max": 21.42,
+          "pressure": 1016,
+          "sea_level": 1016,
+          "grnd_level": 868,
+          "humidity": 37,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 2
+        },
+        "wind": {
+          "speed": 5.3,
+          "deg": 112,
+          "gust": 12.95
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-17 21:00:00"
+      },
+      {
+        "dt": 1758153600,
+        "main": {
+          "temp": 19.32,
+          "feels_like": 18.51,
+          "temp_min": 19.32,
+          "temp_max": 19.32,
+          "pressure": 1016,
+          "sea_level": 1016,
+          "grnd_level": 867,
+          "humidity": 46,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 1
+        },
+        "wind": {
+          "speed": 5.58,
+          "deg": 78,
+          "gust": 13.77
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-18 00:00:00"
+      },
+      {
+        "dt": 1758164400,
+        "main": {
+          "temp": 16.6,
+          "feels_like": 15.86,
+          "temp_min": 16.6,
+          "temp_max": 16.6,
+          "pressure": 1016,
+          "sea_level": 1016,
+          "grnd_level": 866,
+          "humidity": 59,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 4,
+          "deg": 99,
+          "gust": 9.84
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-18 03:00:00"
+      },
+      {
+        "dt": 1758175200,
+        "main": {
+          "temp": 20.82,
+          "feels_like": 20.13,
+          "temp_min": 20.82,
+          "temp_max": 20.82,
+          "pressure": 1018,
+          "sea_level": 1018,
+          "grnd_level": 869,
+          "humidity": 45,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 4.61,
+          "deg": 81,
+          "gust": 7.64
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-18 06:00:00"
+      },
+      {
+        "dt": 1758186000,
+        "main": {
+          "temp": 30.57,
+          "feels_like": 28.63,
+          "temp_min": 30.57,
+          "temp_max": 30.57,
+          "pressure": 1015,
+          "sea_level": 1015,
+          "grnd_level": 871,
+          "humidity": 17,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 3.72,
+          "deg": 56,
+          "gust": 3.65
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-18 09:00:00"
+      },
+      {
+        "dt": 1758196800,
+        "main": {
+          "temp": 34,
+          "feels_like": 31.47,
+          "temp_min": 34,
+          "temp_max": 34,
+          "pressure": 1011,
+          "sea_level": 1011,
+          "grnd_level": 869,
+          "humidity": 11,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 2.31,
+          "deg": 100,
+          "gust": 1.83
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-18 12:00:00"
+      },
+      {
+        "dt": 1758207600,
+        "main": {
+          "temp": 31.73,
+          "feels_like": 29.53,
+          "temp_min": 31.73,
+          "temp_max": 31.73,
+          "pressure": 1011,
+          "sea_level": 1011,
+          "grnd_level": 868,
+          "humidity": 12,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 6
+        },
+        "wind": {
+          "speed": 4.67,
+          "deg": 117,
+          "gust": 3.81
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-18 15:00:00"
+      },
+      {
+        "dt": 1758218400,
+        "main": {
+          "temp": 24.01,
+          "feels_like": 23.35,
+          "temp_min": 24.01,
+          "temp_max": 24.01,
+          "pressure": 1016,
+          "sea_level": 1016,
+          "grnd_level": 869,
+          "humidity": 34,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 801,
+            "main": "Clouds",
+            "description": "few clouds",
+            "icon": "02n"
+          }
+        ],
+        "clouds": {
+          "all": 11
+        },
+        "wind": {
+          "speed": 6.06,
+          "deg": 122,
+          "gust": 12.33
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-18 18:00:00"
+      },
+      {
+        "dt": 1758229200,
+        "main": {
+          "temp": 20.29,
+          "feels_like": 19.71,
+          "temp_min": 20.29,
+          "temp_max": 20.29,
+          "pressure": 1018,
+          "sea_level": 1018,
+          "grnd_level": 869,
+          "humidity": 51,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 1
+        },
+        "wind": {
+          "speed": 4.92,
+          "deg": 104,
+          "gust": 12.39
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-18 21:00:00"
+      },
+      {
+        "dt": 1758240000,
+        "main": {
+          "temp": 18.09,
+          "feels_like": 17.52,
+          "temp_min": 18.09,
+          "temp_max": 18.09,
+          "pressure": 1019,
+          "sea_level": 1019,
+          "grnd_level": 869,
+          "humidity": 60,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 1
+        },
+        "wind": {
+          "speed": 4.03,
+          "deg": 85,
+          "gust": 10.87
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-19 00:00:00"
+      },
+      {
+        "dt": 1758250800,
+        "main": {
+          "temp": 16.82,
+          "feels_like": 16.23,
+          "temp_min": 16.82,
+          "temp_max": 16.82,
+          "pressure": 1019,
+          "sea_level": 1019,
+          "grnd_level": 868,
+          "humidity": 64,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 2.87,
+          "deg": 86,
+          "gust": 6.51
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-19 03:00:00"
+      },
+      {
+        "dt": 1758261600,
+        "main": {
+          "temp": 22.7,
+          "feels_like": 22.04,
+          "temp_min": 22.7,
+          "temp_max": 22.7,
+          "pressure": 1020,
+          "sea_level": 1020,
+          "grnd_level": 872,
+          "humidity": 39,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 3.71,
+          "deg": 83,
+          "gust": 6.36
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-19 06:00:00"
+      },
+      {
+        "dt": 1758272400,
+        "main": {
+          "temp": 29.89,
+          "feels_like": 28.05,
+          "temp_min": 29.89,
+          "temp_max": 29.89,
+          "pressure": 1018,
+          "sea_level": 1018,
+          "grnd_level": 873,
+          "humidity": 14,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 5.01,
+          "deg": 100,
+          "gust": 6.39
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-19 09:00:00"
+      },
+      {
+        "dt": 1758283200,
+        "main": {
+          "temp": 32.32,
+          "feels_like": 30.03,
+          "temp_min": 32.32,
+          "temp_max": 32.32,
+          "pressure": 1014,
+          "sea_level": 1014,
+          "grnd_level": 871,
+          "humidity": 12,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 5.92,
+          "deg": 120,
+          "gust": 5.99
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-19 12:00:00"
+      },
+      {
+        "dt": 1758294000,
+        "main": {
+          "temp": 29.98,
+          "feels_like": 28.12,
+          "temp_min": 29.98,
+          "temp_max": 29.98,
+          "pressure": 1014,
+          "sea_level": 1014,
+          "grnd_level": 870,
+          "humidity": 12,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 6.16,
+          "deg": 116,
+          "gust": 6.19
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-19 15:00:00"
+      },
+      {
+        "dt": 1758304800,
+        "main": {
+          "temp": 24.13,
+          "feels_like": 23.12,
+          "temp_min": 24.13,
+          "temp_max": 24.13,
+          "pressure": 1019,
+          "sea_level": 1019,
+          "grnd_level": 871,
+          "humidity": 20,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 5.85,
+          "deg": 114,
+          "gust": 13.17
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-19 18:00:00"
+      },
+      {
+        "dt": 1758315600,
+        "main": {
+          "temp": 21.07,
+          "feels_like": 19.94,
+          "temp_min": 21.07,
+          "temp_max": 21.07,
+          "pressure": 1020,
+          "sea_level": 1020,
+          "grnd_level": 871,
+          "humidity": 27,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 6.83,
+          "deg": 104,
+          "gust": 15.03
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-19 21:00:00"
+      },
+      {
+        "dt": 1758326400,
+        "main": {
+          "temp": 18.58,
+          "feels_like": 17.43,
+          "temp_min": 18.58,
+          "temp_max": 18.58,
+          "pressure": 1020,
+          "sea_level": 1020,
+          "grnd_level": 870,
+          "humidity": 36,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 5.39,
+          "deg": 88,
+          "gust": 13.76
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-20 00:00:00"
+      },
+      {
+        "dt": 1758337200,
+        "main": {
+          "temp": 16.7,
+          "feels_like": 15.6,
+          "temp_min": 16.7,
+          "temp_max": 16.7,
+          "pressure": 1020,
+          "sea_level": 1020,
+          "grnd_level": 869,
+          "humidity": 45,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 3.98,
+          "deg": 93,
+          "gust": 11.64
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-20 03:00:00"
+      },
+      {
+        "dt": 1758348000,
+        "main": {
+          "temp": 21.8,
+          "feels_like": 20.92,
+          "temp_min": 21.8,
+          "temp_max": 21.8,
+          "pressure": 1021,
+          "sea_level": 1021,
+          "grnd_level": 872,
+          "humidity": 34,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 5.57,
+          "deg": 100,
+          "gust": 10.01
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-20 06:00:00"
+      },
+      {
+        "dt": 1758358800,
+        "main": {
+          "temp": 29.06,
+          "feels_like": 27.46,
+          "temp_min": 29.06,
+          "temp_max": 29.06,
+          "pressure": 1018,
+          "sea_level": 1018,
+          "grnd_level": 873,
+          "humidity": 18,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 5.09,
+          "deg": 98,
+          "gust": 4.78
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-20 09:00:00"
+      },
+      {
+        "dt": 1758369600,
+        "main": {
+          "temp": 31.67,
+          "feels_like": 29.49,
+          "temp_min": 31.67,
+          "temp_max": 31.67,
+          "pressure": 1014,
+          "sea_level": 1014,
+          "grnd_level": 871,
+          "humidity": 10,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 5.27,
+          "deg": 107,
+          "gust": 4.82
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-20 12:00:00"
+      },
+      {
+        "dt": 1758380400,
+        "main": {
+          "temp": 29.33,
+          "feels_like": 27.62,
+          "temp_min": 29.33,
+          "temp_max": 29.33,
+          "pressure": 1014,
+          "sea_level": 1014,
+          "grnd_level": 869,
+          "humidity": 11,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 6.02,
+          "deg": 109,
+          "gust": 5.43
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-20 15:00:00"
+      },
+      {
+        "dt": 1758391200,
+        "main": {
+          "temp": 23.16,
+          "feels_like": 21.9,
+          "temp_min": 23.16,
+          "temp_max": 23.16,
+          "pressure": 1017,
+          "sea_level": 1017,
+          "grnd_level": 869,
+          "humidity": 14,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 5.72,
+          "deg": 109,
+          "gust": 13.29
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-20 18:00:00"
+      },
+      {
+        "dt": 1758402000,
+        "main": {
+          "temp": 19.48,
+          "feels_like": 18.21,
+          "temp_min": 19.48,
+          "temp_max": 19.48,
+          "pressure": 1018,
+          "sea_level": 1018,
+          "grnd_level": 869,
+          "humidity": 28,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 5.32,
+          "deg": 102,
+          "gust": 13.3
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-20 21:00:00"
+      },
+      {
+        "dt": 1758412800,
+        "main": {
+          "temp": 16.82,
+          "feels_like": 15.58,
+          "temp_min": 16.82,
+          "temp_max": 16.82,
+          "pressure": 1018,
+          "sea_level": 1018,
+          "grnd_level": 867,
+          "humidity": 39,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 3.39,
+          "deg": 84,
+          "gust": 9.1
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-21 00:00:00"
+      },
+      {
+        "dt": 1758423600,
+        "main": {
+          "temp": 15.19,
+          "feels_like": 13.76,
+          "temp_min": 15.19,
+          "temp_max": 15.19,
+          "pressure": 1019,
+          "sea_level": 1019,
+          "grnd_level": 867,
+          "humidity": 38,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 2.49,
+          "deg": 69,
+          "gust": 5.02
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-21 03:00:00"
+      },
+      {
+        "dt": 1758434400,
+        "main": {
+          "temp": 22.41,
+          "feels_like": 21.31,
+          "temp_min": 22.41,
+          "temp_max": 22.41,
+          "pressure": 1018,
+          "sea_level": 1018,
+          "grnd_level": 870,
+          "humidity": 23,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 3.51,
+          "deg": 80,
+          "gust": 5.65
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-21 06:00:00"
+      },
+      {
+        "dt": 1758445200,
+        "main": {
+          "temp": 29.91,
+          "feels_like": 28.07,
+          "temp_min": 29.91,
+          "temp_max": 29.91,
+          "pressure": 1016,
+          "sea_level": 1016,
+          "grnd_level": 871,
+          "humidity": 11,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 3.67,
+          "deg": 93,
+          "gust": 3.44
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-21 09:00:00"
+      },
+      {
+        "dt": 1758456000,
+        "main": {
+          "temp": 32.43,
+          "feels_like": 30.13,
+          "temp_min": 32.43,
+          "temp_max": 32.43,
+          "pressure": 1011,
+          "sea_level": 1011,
+          "grnd_level": 869,
+          "humidity": 9,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 3.99,
+          "deg": 118,
+          "gust": 3.44
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-21 12:00:00"
+      },
+      {
+        "dt": 1758466800,
+        "main": {
+          "temp": 30.63,
+          "feels_like": 28.71,
+          "temp_min": 30.63,
+          "temp_max": 30.63,
+          "pressure": 1011,
+          "sea_level": 1011,
+          "grnd_level": 867,
+          "humidity": 7,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 5.01,
+          "deg": 114,
+          "gust": 4.03
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-21 15:00:00"
+      },
+      {
+        "dt": 1758477600,
+        "main": {
+          "temp": 22.67,
+          "feels_like": 21.23,
+          "temp_min": 22.67,
+          "temp_max": 22.67,
+          "pressure": 1014,
+          "sea_level": 1014,
+          "grnd_level": 867,
+          "humidity": 9,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 4.42,
+          "deg": 109,
+          "gust": 11.66
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-21 18:00:00"
+      },
+      {
+        "dt": 1758488400,
+        "main": {
+          "temp": 20.22,
+          "feels_like": 18.72,
+          "temp_min": 20.22,
+          "temp_max": 20.22,
+          "pressure": 1015,
+          "sea_level": 1015,
+          "grnd_level": 867,
+          "humidity": 16,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 5.48,
+          "deg": 94,
+          "gust": 13.79
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-21 21:00:00"
+      },
+      {
+        "dt": 1758499200,
+        "main": {
+          "temp": 17.18,
+          "feels_like": 15.5,
+          "temp_min": 17.18,
+          "temp_max": 17.18,
+          "pressure": 1015,
+          "sea_level": 1015,
+          "grnd_level": 865,
+          "humidity": 21,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 3.06,
+          "deg": 65,
+          "gust": 9.57
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-22 00:00:00"
+      },
+      {
+        "dt": 1758510000,
+        "main": {
+          "temp": 16.4,
+          "feels_like": 14.91,
+          "temp_min": 16.4,
+          "temp_max": 16.4,
+          "pressure": 1016,
+          "sea_level": 1016,
+          "grnd_level": 865,
+          "humidity": 31,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 2.8,
+          "deg": 20,
+          "gust": 8.48
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "n"
+        },
+        "dt_txt": "2025-09-22 03:00:00"
+      },
+      {
+        "dt": 1758520800,
+        "main": {
+          "temp": 24.22,
+          "feels_like": 23.35,
+          "temp_min": 24.22,
+          "temp_max": 24.22,
+          "pressure": 1016,
+          "sea_level": 1016,
+          "grnd_level": 869,
+          "humidity": 25,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 3.87,
+          "deg": 7,
+          "gust": 7.08
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-22 06:00:00"
+      },
+      {
+        "dt": 1758531600,
+        "main": {
+          "temp": 31.52,
+          "feels_like": 29.37,
+          "temp_min": 31.52,
+          "temp_max": 31.52,
+          "pressure": 1013,
+          "sea_level": 1013,
+          "grnd_level": 870,
+          "humidity": 14,
+          "temp_kf": 0
+        },
+        "weather": [
+          {
+            "id": 800,
+            "main": "Clear",
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ],
+        "clouds": {
+          "all": 0
+        },
+        "wind": {
+          "speed": 3.84,
+          "deg": 354,
+          "gust": 2.72
+        },
+        "visibility": 10000,
+        "pop": 0,
+        "sys": {
+          "pod": "d"
+        },
+        "dt_txt": "2025-09-22 09:00:00"
+      }
+    ],
+    "city": {
+      "id": 894701,
+      "name": "Bulawayo",
+      "coord": {
+        "lat": -20.1946,
+        "lon": 28.6136
+      },
+      "country": "ZW",
+      "population": 699385,
+      "timezone": 7200,
+      "sunrise": 1758081593,
+      "sunset": 1758124826
+    }
+  },
+  "recommendedTimes": {
+    "weather": {
+      "dt": 1758110400,
+      "main": {
+        "temp": 23.65,
+        "feels_like": 24.37,
+        "temp_min": 23.65,
+        "temp_max": 24.11,
+        "pressure": 1017,
+        "sea_level": 1017,
+        "grnd_level": 1017,
+        "humidity": 88,
+        "temp_kf": -0.46
+      },
+      "weather": [
+        {
+          "id": 803,
+          "main": "Clouds",
+          "description": "broken clouds",
+          "icon": "04d"
+        }
+      ],
+      "clouds": {
+        "all": 52
+      },
+      "wind": {
+        "speed": 3.31,
+        "deg": 83,
+        "gust": 3.79
+      },
+      "visibility": 10000,
+      "pop": 0,
+      "sys": {
+        "pod": "d"
+      },
+      "dt_txt": "2025-09-17 12:00:00"
+    }
+  },
+  "placeScore": {
+    "overallScore": "9.0",
+    "hourlyScores": [
+      {
+        "hour": 6,
+        "score": 100,
+        "weather": null,
+        "crowd": 40,
+        "crowdDescription": "Low"
+      },
+      {
+        "hour": 7,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 8,
+        "score": 100,
+        "weather": {
+          "condition": "Clear",
+          "temp": 20.82,
+          "description": "clear sky"
+        },
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 9,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 10,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 11,
+        "score": 85,
+        "weather": {
+          "condition": "Clear",
+          "temp": 30.57,
+          "description": "clear sky"
+        },
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 12,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 13,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 14,
+        "score": 85,
+        "weather": {
+          "condition": "Clear",
+          "temp": 33.12,
+          "description": "clear sky"
+        },
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 15,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 16,
+        "score": 95,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 17,
+        "score": 75,
+        "weather": {
+          "condition": "Clouds",
+          "temp": 32.53,
+          "description": "few clouds"
+        },
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 18,
+        "score": 100,
+        "weather": null,
+        "crowd": 50,
+        "crowdDescription": "Moderate"
+      },
+      {
+        "hour": 19,
+        "score": 90,
+        "weather": null,
+        "crowd": 70,
+        "crowdDescription": "High"
+      },
+      {
+        "hour": 20,
+        "score": 70,
+        "weather": {
+          "condition": "Clouds",
+          "temp": 24.92,
+          "description": "scattered clouds"
+        },
+        "crowd": 70,
+        "crowdDescription": "High"
+      },
+      {
+        "hour": 21,
+        "score": 75,
+        "weather": null,
+        "crowd": 70,
+        "crowdDescription": "High"
+      }
+    ],
+    "recommendations": [
+      {
+        "time": 6,
+        "tip": "Golden hour — great for photography"
+      },
+      {
+        "time": 18,
+        "tip": "Golden hour — great for photography"
+      },
+      {
+        "time": 19,
+        "tip": "Golden hour — great for photography"
+      },
+      {
+        "tip": "Perfect day — highly recommended!"
+      },
+      {
+        "tip": "Quietest times today: 6:00"
+      },
+      {
+        "tip": "Avoid peak crowds at: 19, 20, 21:00"
+      },
+      {
+        "tip": "Stay hydrated - it's quite hot."
+      }
+    ],
+    "metadata": {
+      "totalHoursAnalyzed": 16,
+      "weatherDataPoints": 40,
+      "busyDataAvailable": true,
+      "busyDataSource": "BestTime API",
+      "venueInfo": {
+        "venue_id": "ven_30784f744f30577765324252345274574a7048566d31714a496843",
+        "venue_name": "Hillside Dams Conservancy Office",
+        "venue_address": "RJ47+5F2 Bulawayo Zimbabwe",
+        "venue_address_list": [
+          "RJ47+5F2",
+          "Bulawayo",
+          "Zimbabwe"
+        ],
+        "venue_timezone": "Africa/Harare",
+        "venue_dwell_time_min": 0,
+        "venue_dwell_time_max": 0,
+        "venue_dwell_time_avg": 0,
+        "venue_type": "HIKING",
+        "venue_types": [
+          "hiking_area",
+          "park",
+          "tourist_attraction"
+        ],
+        "venue_lat": -20.1946047,
+        "venue_lon": 28.6136284,
+        "rating": 4.2,
+        "reviews": 677,
+        "price_level": 0
+      }
+    }
+  }
+}

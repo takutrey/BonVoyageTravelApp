@@ -1,0 +1,22 @@
+-- Places & viewpoints
+Place(
+id, name, country, region, centerLat, centerLng, timezone, seasonalityJson
+)
+Viewpoint(id, placeId, name, lat, lng, elevationM, accessNotes, safetyNotes, typicalFocalMin, typicalFocalMax)
+
+-- Photo guidance
+PhotoTip(id, viewpointId, orientationDeg, bestRangesJson, compositionNotes, sampleImageUrl)
+
+-- Travel graph (for on-foot/vehicle routing inside site)
+Edge(id, fromViewpointId, toViewpointId, mode ENUM('walk','drive'), distanceM, avgTimeMin)
+
+-- Time intelligence
+CrowdLevel(placeId, yyyyMmDd, hour, level ENUM('low','med','high'))
+SeasonalRule(placeId, month, tag, weight)  -- e.g., 'HighMist', 'LowWater'
+
+-- Forecast snapshots (hourly)
+Forecast(placeId, isoHour, tempC, windKph, precipProb, cloudCoverPct, visibilityKm)
+
+-- User itinerary
+Itinerary(id, userId, date, startTimeLocal, endTimeLocal, mode)
+Stop(id, itineraryId, viewpointId, etaLocal, etdLocal, score, notes)
